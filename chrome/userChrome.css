@@ -1,0 +1,25 @@
+/* Basic Transparency */
+:root {
+  @media not (prefers-reduced-transparency) {
+    @supports not -moz-bool-pref( "glassfox.transparency.disabled") {
+      appearance: -moz-sidebar !important;
+    }
+  }
+}
+
+/* UI 배경 투명화 */
+:root:not([windowtype="Toolkit:PictureInPicture"],
+[inDOMFullscreen]) {
+  #browser {
+    background: transparent !important;
+    #sidebar-main, .browserContainer {
+      background: transparent !important;
+      #tabbrowser-tabpanels {
+        background: transparent !important;
+      }
+    }
+  }
+  #navigator-toolbox {
+    background: transparent !important;
+  }
+}
