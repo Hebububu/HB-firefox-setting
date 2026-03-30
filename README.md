@@ -3,6 +3,7 @@
 A lightweight macOS Firefox transparency theme based on [GlassFox](https://github.com/Ashley-Cause/GlassFox/). Stripped down to focus purely on transparency — no rounded corners, shadows, or extra styling.
 
 ![Screenshot](screenshots/screenshot.png)
+> macOS vibrancy — desktop wallpaper visible through the browser
 
 ## Features
 
